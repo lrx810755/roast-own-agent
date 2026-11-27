@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 
 # One line, 102 characters, within the 200 character limit.
+# Written with no trailing newline; deterministic, no network.
 LINE = "My agent treats every yes-or-no question like a dissertation defense, then bills me for the footnotes."
 
 
